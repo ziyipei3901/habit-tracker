@@ -27,6 +27,9 @@ Open index.html in a browser or run a local HTTP server.
 
 This is my first web application built from scratch as part of my frontend development learning journey.
 
+## Live Demo
+
+[Try Daily Habit Tracker](https://ziyi-habit-tracker.netlify.app/)
 ## Author
 
 Ziyi Pei
