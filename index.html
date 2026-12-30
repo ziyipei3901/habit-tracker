@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <p id="todayDate"></p>
+        <h1>My Daily Habits</h1>
+    </header>
+
+    <section class="progress-card">
+        <h2>Today's Progress</h2>
+
+        <p id="progressText">0 / 3 completed</p>
+
+        <progress id="habitProgress"
+                  value="0"
+                  max="3"
+                  aria-label="Daily habit progress">
+        </progress>
+    </section>
+
+    <h2>Today's Habits</h2>
+
+    <ul id="habitList"></ul>
+
+    <button id="addBtn">+ Add Habit</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
